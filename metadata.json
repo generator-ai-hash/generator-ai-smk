@@ -1,0 +1,6 @@
+{
+  "name": "ModulAjar — Generator Kurikulum & CP ATP",
+  "description": "Generator perangkat ajar Kurikulum Merdeka & Kemenag bertenaga AI dengan koreksi otomatis: Kop Surat terpadu, Modul Ajar, LKPD, Analisis CP/TP/ATP, Prota, Promes, Kaldik, dan Pustaka Modul.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
